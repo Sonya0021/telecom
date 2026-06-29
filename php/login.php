@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Городская телефонная сеть — Авторизация</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../colors.css">
+</head>
+<body>
+    <main class="auth-container">
+        <div class="auth-card">
+            <h1>Login</h1>
+            <span class="underline"></span>
+            
+            <form action="../php/login.php" method="GET" class="auth-form">
+                <input type="text" name="phone" placeholder="+7 (965) 432-70-17" required>
+                <input type="password" name="password" placeholder="••••" required>
+                
+                <div class="auth-links">
+                    <a href="#">Forgot password?</a>
+                    <a href="sign_up.php">Not registered?</a>
+                </div>
+                
+                <button type="submit" class="btn-login">Log In</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
